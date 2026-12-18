@@ -87,9 +87,9 @@ Visualizations:
 
 The decomposition tree helps explore channel ranking data by category and understand how the data can be broken down across different dimensions.
 
-## 📐 DAX Calculation
+## 📐 Calculation
 
-The project includes a DAX calculation for average views over the last 30 days.
+The project includes a calculation for average views over the last 30 days.
 
 ```dax
 Average Views Last 30 Days =
@@ -104,21 +104,7 @@ CALCULATE(
 )
 ```
 
-Note: This is the DAX query stored in the project. Check the actual model table and column names before reusing it in another Power BI file.
-
-## 📸 Dashboard Preview
-
-### Page 1 – YouTube Statistics Overview
-
-![YouTube Overview](Dashboard-Screenshots/Page-1.png)
-
-### Page 2 – Channel & Category Analysis
-
-![Channel Analysis](Dashboard-Screenshots/Page-2.png)
-
-### Page 3 – Channel Ranking Analysis
-
-![Ranking Analysis](Dashboard-Screenshots/Page-3.png)
+Note: This is the query stored in the project. Check the actual model table and column names before reusing it in another Power BI file.
 
 ## 💡 Key Skills Demonstrated
 
@@ -134,19 +120,12 @@ Note: This is the DAX query stored in the project. Check the actual model table 
 ## 📁 Project Files
 
 - `Power BI Capstone.pbix` – Complete Power BI project file.
-- `Dataset/` – Dataset used in the analysis, if shared separately.
 - `Dashboard-Screenshots/` – Dashboard screenshots.
 - `README.md` – Project documentation.
 
 ## 🔗 Interactive Power BI Dashboard
 
-[Click Here to View My Power BI Dashboard](YOUR_POWER_BI_REPORT_LINK)
-
-## 👨‍💻 Author
-
-**Your Name**
-
-Data Analytics | Power BI | SQL | Excel | Data Visualization
+[Click Here to View My Power BI Dashboard](https://app.powerbi.com/groups/me/dashboards/a14e9dbc-aa6d-4b69-accc-10fc4edd60b4?experience=power-bi)
 
 ---
 
